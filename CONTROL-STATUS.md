@@ -2,7 +2,7 @@
 
 > All changes to production must go through a pull request, code review, and automated test before merge.
 
-Last run: **2026-12-24T06:01:56.292Z** (trigger: schedule) · Evidence: `evidence/runs/2026-12-24/060156Z-run.json`
+Last run: **2026-12-24T13:51:56.785Z** (trigger: schedule) · Evidence: `evidence/runs/2026-12-24/135156Z-run.json`
 
 | Repo | Scope | Result | P1 | P2 | P3 | P4 | P5 | P6 | D1 | D2 | D3 |
 |---|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
